@@ -4,10 +4,10 @@ Microscopia confocal é uma técnica utilizada para aumentar o contraste da imag
 
 # Objetivos:
 Esse projeto tem por objetivo criar um software para configuração automatizada de um microscópio confocal de varredura a laser.
-*Setar configurações padrões;
-*Criar interface do usuário; 
-*Mecanismo de calibração na horizontal;
-*Mecanismo de calibração na vertical.
+* Setar configurações padrões;
+* Criar interface do usuário; 
+* Mecanismo de calibração na horizontal;
+* Mecanismo de calibração na vertical.
 
 
 ## Referências
